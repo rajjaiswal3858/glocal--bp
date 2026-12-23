@@ -1,0 +1,29 @@
+node_modules/
+public/
+dist/
+
+# Recorded third-party reference copy and its tools: never publish (see README.md)
+/archive/
+/betterpitch/
+/api/
+/comparisons/
+/screenshots/
+/server.js
+/build-vercel.js
+/capture.js
+/capture-log.txt
+/compare.js
+/fetch-missing.js
+/pages.txt
+/png.js
+/recolor-images.js
+/scroller.js
+/verify.js
+/verify-report.txt
+/vercel.legacy.json
+/.vercelignore.legacy
+/README.reference.md
+
+# Internal brief
+/WEBSITE-PROMPT.md
+.env*

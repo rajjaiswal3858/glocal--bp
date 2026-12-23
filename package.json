@@ -1,0 +1,31 @@
+{
+  "name": "glocal-ai-website",
+  "version": "1.0.0",
+  "description": "Glocal AI website: static site generated from site/ with no runtime dependencies",
+  "scripts": {
+    "build": "node build.js",
+    "serve": "node serve.js",
+    "start": "node build.js && node serve.js",
+    "test": "node check.js",
+    "build:panel": "node build-panel.js",
+    "reference:capture": "node capture.js",
+    "reference:verify": "node verify.js",
+    "reference:compare": "node compare.js",
+    "reference:fetch-missing": "node fetch-missing.js",
+    "reference:recolor": "node recolor-images.js",
+    "reference:start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "private": true,
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "gsap": "^3.15.1",
+    "leva": "^0.10.1",
+    "puppeteer-core": "^23.11.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
